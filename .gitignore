@@ -1,0 +1,7 @@
+node_modules
+package-lock.json
+.next
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
